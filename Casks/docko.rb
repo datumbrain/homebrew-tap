@@ -1,9 +1,9 @@
 cask "docko" do
   arch arm: "arm64", intel: "amd64"
 
-  version "1.0.2.261211"
-  sha256 arm:   "eb77dee90de4fd73824e2d4d22870277f6216d5b37d1518795e63cbafe827e49",
-         intel: "ba7a88a8e4e6f79d1e7e067187127ee0592c1a5119e8652a34f8bf8f0ab219ac"
+  version "1.0.3.261214"
+  sha256 arm:   "c1018119388e7bd0b3b44d8079dcdaa92625bfd64b6d7dce18092c7edc739a9a",
+         intel: "73e31489cc3c1fa84253f8d79188d8ff5cf04bd433bc1e937fe05606bafa0cbd"
 
   url "https://github.com/datumbrain/docko/releases/download/v#{version}/docko-v#{version}-#{arch}.dmg"
   name "docko"
