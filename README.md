@@ -6,6 +6,7 @@ Apps and tools from [Datum Brain](https://datumbrain.com), installed with
 | App | What it is | Install |
 |---|---|---|
 | [docko](https://github.com/datumbrain/docko) | A stupidly simple Docker manager for macOS | `brew install --cask datumbrain/tap/docko` |
+| [keyprobe](https://github.com/datumbrain/keyprobe) | Check whether LLM API keys work, have credit, and which models they reach | `brew install datumbrain/tap/keyprobe` |
 
 ## Using it
 
