@@ -1,28 +1,28 @@
 class Keyprobe < Formula
   desc "Check whether LLM API keys work, have credit, and which models they reach"
   homepage "https://datumbrain.github.io/keyprobe/"
-  version "1.0.4.261217"
+  version "1.0.5.261217"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/datumbrain/keyprobe/releases/download/v#{version}/keyprobe-v#{version}-darwin-arm64.tar.gz"
-      sha256 "4a3caea79535a391b98f37e282ae3b8cbb2504eb73e93660ab9f2cbc57fc7e6a"
+      sha256 "6f49b74118da6a3e8dda4fb94badb71d94bfa1d21e4455ea456fdeddc5dc13a7"
     end
     on_intel do
       url "https://github.com/datumbrain/keyprobe/releases/download/v#{version}/keyprobe-v#{version}-darwin-amd64.tar.gz"
-      sha256 "59478f2bad17fd129fceadfcae00b5ad1d76592edcb7c806dbc2ca5acf1845a7"
+      sha256 "305030918bde173d5ab744d12479244fffc0350e1a6bb26993a8a6c2c8ba04b5"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/datumbrain/keyprobe/releases/download/v#{version}/keyprobe-v#{version}-linux-arm64.tar.gz"
-      sha256 "55ecac54f63301bd467e0840362de1c47cf72cdd9384fea73bbd0e5cdab2675d"
+      sha256 "6c8ba6fa6dd73de1b0bb4df5f6cd1d9663243fa533d198c6e0c6449c3c3bafe5"
     end
     on_intel do
       url "https://github.com/datumbrain/keyprobe/releases/download/v#{version}/keyprobe-v#{version}-linux-amd64.tar.gz"
-      sha256 "2d2fb909bc4b03d03edca90314aa0f5a583e809ea447d81d0746c90177960834"
+      sha256 "0ab5a8fe207ce3c004758fa8ce1e9e1d6bef289cd2c5b6507d2e4ca28c5ccd03"
     end
   end
 
